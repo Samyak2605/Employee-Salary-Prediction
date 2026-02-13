@@ -1,0 +1,61 @@
+export const pages = {
+  view: [
+    { id: 'dashboard', name: 'Dashboard' },
+    { id: 'customers', name: 'Customers' },
+    { id: 'banners', name: 'Banners' },
+    { id: 'categories', name: 'Categories' },
+    { id: 'suppliers', name: 'Suppliers' },
+    { id: 'products', name: 'Products' },
+    { id: 'coupons', name: 'Coupons' },
+    { id: 'orders', name: 'Orders' },
+    { id: 'delivery-management', name: 'Delivery Management' },
+    { id: 'delivery-locations', name: 'Delivery Locations' },
+    { id: 'template', name: 'Template' },
+    { id: 'whatsapp-chat', name: 'WhatsApp Chat' },
+    { id: 'blogs', name: 'Blogs' },
+    { id: 'payment-gateway', name: 'List Payment Gateway' },
+    { id: 'push-notification', name: 'Push Notification' },
+    { id: 'settings', name: 'Settings' },
+    { id: 'user-access', name: 'User Access' },
+    { id: 'wallet', name: 'Wallet' }
+  ],
+  add: [
+    { id: 'customers', name: 'Customers' },
+    { id: 'banners', name: 'Banners' },
+    { id: 'categories', name: 'Categories' },
+    { id: 'suppliers', name: 'Suppliers' },
+    { id: 'products', name: 'Products' },
+    { id: 'coupons', name: 'Coupons' },
+    { id: 'delivery-management', name: 'Delivery Management' },
+    { id: 'blogs', name: 'Blogs' },
+    { id: 'vacation', name: 'Vacation (Dashboard)' },
+    { id: 'user-access', name: 'User Access' }
+  ],
+  edit: [
+    { id: 'customers', name: 'Customers' },
+    { id: 'banners', name: 'Banners' },
+    { id: 'categories', name: 'Categories' },
+    { id: 'suppliers', name: 'Suppliers' },
+    { id: 'products', name: 'Products' },
+    { id: 'coupons', name: 'Coupons' },
+    { id: 'orders', name: 'Orders' },
+    { id: 'delivery-management', name: 'Delivery Management' },
+    { id: 'blogs', name: 'Blogs' },
+    { id: 'settings', name: 'Settings' },
+    { id: 'delivery-locations', name: 'Delivery Locations' },
+    { id: 'template', name: 'Template' },
+    { id: 'whatsapp-chat', name: 'WhatsApp Chat' },
+    { id: 'user-access', name: 'User Access' }
+  ],
+  delete: [
+    { id: 'customers', name: 'Customers' },
+    { id: 'banners', name: 'Banners' },
+    { id: 'categories', name: 'Categories' },
+    { id: 'suppliers', name: 'Suppliers' },
+    { id: 'products', name: 'Products' },
+    { id: 'coupons', name: 'Coupons' },
+    { id: 'delivery-management', name: 'Delivery Management' },
+    { id: 'blogs', name: 'Blogs' },
+    { id: 'user-access', name: 'User Access' }
+  ]
+};
